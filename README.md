@@ -11,7 +11,7 @@
 
 ## Запуск
 ```powershell
-dotnet run --project Lab05_Methods
+dotnet run
 ```
 
 ## Результат виконання
